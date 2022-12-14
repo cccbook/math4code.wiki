@@ -1,0 +1,1 @@
+[陳鍾誠](https://www.cakeresume.com/f5611f) 於 [金門大學](https://www.nqu.edu.tw/)
