@@ -4,7 +4,7 @@
 ---------|--------------------------------------------------------------------------------
 經典數學 | [數學的整體結構](MathOverview) / [代數學](Algebra) / [幾何學](Geometry) / [微積分](Calculus)
 應用數學 | [離散數學](Discrete) / [線性代數](Linear) / [機率統計](Statistics)
-工程數學 | [微分方程](DiffEq) / [向量場](Vector) / [波動的數學](WaveMath) / [逼近論](Approximation) / [轉換論](Transformation)
+工程數學 | [微分方程](DiffEq) / [向量場](Vector) / [波動的數學](WaveMath) / [逼近與轉換](ApproxTrans)
 進階數學 | [高維空間](Dimension) / [泛函分析](Functional) / [實變函數](Real) / [複變函數](Complex)
 電腦數學 | [硬體的數學](CpuMath) / [軟體的數學](CodeMath) / [網路的數學](NetMath)
 資料數學 | [文字與數學](TextMath) / [影像與數學](ImageMath) / [聲音與數學](VoiceMath)
