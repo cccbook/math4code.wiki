@@ -6,9 +6,11 @@
 
 CMOS 是由 [PMOS](PMOS) 結構與其互補的 [NMOS](NMOS) 結構所形成的，這種結構在任何時候都只有一個方向會導通，也就是向上接到高電位 (1) 或向下接到低電位 (0)，於是形成了以 0/1 為主的二值邏輯結構。
 
+![CMOS構成的NOT電路](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CMOS_Inverter.svg/220px-CMOS_Inverter.svg.png)
+
 布林代數是用來描述 0/1 (True/False) 的數學，透過 AND/OR/NOT 三種運算 (邏輯閘)，我們可以建構出所有數位電路，包含 CPU。
 
 如果我們用 NAND 閘當基礎，可以用一個 NAND 閘建構出 NOT，兩個 NAND 閘建構出 AND，三個 NAND 閘建構出 OR，所以我們說 NAND 閘是完備的基本元件，可以建構出所有數位電路。(改用 NOR 閘，也同樣可以)
 
-
+![CMOS構成的NAND電路](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/CMOS_NAND.svg/170px-CMOS_NAND.svg.png)
 
