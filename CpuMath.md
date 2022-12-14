@@ -1,5 +1,10 @@
 # 硬體的結構
 
+* [從 CMOS 到邏輯閘](CmosToGate)
+* [邏輯閘與布林代數](GateToLogic)
+* [IC的設計與製造](IcDesignAndMake)
+
+
 ## CMOS
 
 電腦的主要硬體是中央處理器 [CPU](_Cpu) ，CPU 是由 [CMOS](_CMOS) 所組成的電路，雖然 CMOS 也可以用來做 [類比電路](AnalogCircuit) ，像是 [放大器](_Ampilifier) ，但 CPU 主要是由 [數位電路](_DigitalCircuit) 所構成，CMOS 在其中扮演的角色就像一個開關。
