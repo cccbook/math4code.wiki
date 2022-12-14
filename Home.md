@@ -11,7 +11,7 @@
 資料數學 | [文字與數學](TextMath) / [影像與數學](ImageMath) / [聲音與數學](VoiceMath)
 計算理論 | [語言與計算](Language) / [可計算性](Computable) / [計算複雜度](Complexity) / [λ-Calculus](LambdaCalculus)
 數學應用 | [科學計算](SciComputing) / [密碼學](Cryptography) / [神經網路](NeuralNet) / [深度學習](DeepLearning)
-演算法   | [查表法](Iteration) / [暴力法](BruteForce) / [迭代法](Iteration) / [搜尋法](Search) / [改良法](Improve) / [前處理](preprodcess) / [遞迴法](Recursive) <br/> [分割擊破](divideConquer) / [動態規劃](DynamicProgramming) / [隨機模擬](MonteCarlo) / [分層法](Layer) / [代理法](Delegate) / [化約法](Reduction)
+演算法   | [查表法](Iteration) / [暴力法](BruteForce) / [迭代法](Iteration) / [搜尋法](Search) / [改良法](Improve) / [前處理](preprodcess) / [遞迴法](Recursive) <br/> [分層法](Layer) / [代理法](Delegate) / [化約法] / [分割擊破](divideConquer) / [動態規劃](DynamicProgramming) / [隨機模擬](MonteCarlo)(Reduction)
 附錄     | [數學史](MathHistory) / [電腦史](ComputerHistory) / [Python程式語言](Python)
 
 
