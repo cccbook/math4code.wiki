@@ -4,9 +4,11 @@
 * [代數學](Algebra)
 * [幾何學](Geometry)
 * [微積分](Calculus)
+* [離散數學](Discrete)
+* [線性代數](Linear)
 * [機率](Probability)
 * [統計](Statistics)
-* [線性代數](Linear)
+* [波動的數學](WaveMath)
 * [微分方程](DiffEq)
 * [處理器與數學](CpuMath)
 * [程式與數學](CodeMath)
@@ -26,3 +28,5 @@
 * [深度學習](DeepLearning)
 * [附錄-數學史](MathHistory)
 * [附錄-電腦科學史](ComputerHistory)
+* [附錄-Python程式語言](Python)
+
