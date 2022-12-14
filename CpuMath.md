@@ -10,8 +10,13 @@ CMOS 是由 [PMOS](_PMOS) 結構與其互補的 [NMOS](_NMOS) 結構所形成的
 
 布林代數是用來描述 0/1 (True/False) 的數學，透過 AND/OR/NOT 三種運算 (邏輯閘)，我們可以建構出所有數位電路，包含 CPU。
 
-如果你想學習如何從 NAND 開始建構 CPU 處理器，可以去做 [nand2tetris](_nand2tetris) 的習題。 
-如果我們用 NAND 閘當基礎，可以用一個 NAND 閘建構出 NOT，兩個 NAND 閘建構出 AND，三個 NAND 閘建構出 OR，所以我們說 NAND 閘是完備的基本元件，可以建構出所有數位電路。(改用 NOR 閘，也同樣可以)
+如果你想學習如何從 NAND 開始建構 CPU 處理器，可以去做 [nand2tetris](_nand2tetris) 這門網路課程的習題。 
+
+以 NAND 閘當基礎，可以用一個 NAND 閘建構出 NOT，兩個 NAND 閘建構出 AND，三個 NAND 閘建構出 OR，所以我們說 NAND 閘是完備的基本元件，可以建構出所有數位電路。(改用 NOR 閘，也同樣可以)
 
 ![CMOS構成的NAND電路](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/CMOS_NAND.svg/170px-CMOS_NAND.svg.png)
+
+## 半導體的製程
+
+[半導體的製程](_IcMake) 相當的複雜，
 
