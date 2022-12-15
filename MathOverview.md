@@ -3,8 +3,12 @@
 * [投影片:數學的整體結構(PDF)](https://cccbook.github.io/math4code/docs/10minMathOverview.pdf)
 * [投影片:為何學數學(PDF)](https://cccbook.github.io/math4code/docs/WhyMath.pdf)
 
+![](./img/MathStructure.png)
 
 ## 代數學的結構
+
+![](./img/AlgebraStructure.png)
+
 
 ### 群 (Group)
 
@@ -15,8 +19,10 @@
 3. 單位元素： 存在 G 中的一個元素 e ，使得對於所有 G 中的元素 a ，總有等式 e op a = a op e = a 成立。
 4. 反元素： 對於每個 G 中的 a，存在 G 中的一個元素 b 使得總有 a op b=b op a=e ，則稱 b 為 a 在 G 中的反元素，此處 e  為單位元素。
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Algebraic_structures_-_magma_to_group.svg/330px-Algebraic_structures_-_magma_to_group.svg.png)
-
-![](GroupTable.png)
+![](./img/GroupStructure.png)
 
 ## 幾何學的結構
+
+![](./img/SpaceStructure.png)
+
+
